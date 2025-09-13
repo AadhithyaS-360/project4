@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+}
+
+header {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+section {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+h2 {
+  color: #003366;
+}
+
+.history {
+  background-color: #eaf4fc;
+}
+
+.mission {
+  background-color: #fcefe5;
+}
+
+.team {
+  background-color: #e6fce9;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #003366;
+  color: white;
+}
